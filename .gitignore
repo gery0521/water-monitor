@@ -1,0 +1,38 @@
+﻿# Keil MDK build outputs
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.build_log.htm
+*.dep
+*.axf
+*.hex
+*.lnp
+*.sct
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.iex
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Debug config
+DebugConfig/
+
+# JLink / ST-Link logs
+JLinkLog.txt
+*.jlink
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+*.log
